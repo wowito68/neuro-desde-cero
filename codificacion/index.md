@@ -33,6 +33,8 @@ Usamos s para el estímulo, r(s) para la tasa media en espigas por segundo (Hz),
 - [01 Curvas de sintonía]({{ "/codificacion/curvas-de-sintonia/" | relative_url }})
 - [02 Decodificación de poblaciones]({{ "/codificacion/decodificacion/" | relative_url }})
 - [03 Información en las espigas]({{ "/codificacion/informacion/" | relative_url }})
+- [04 Variabilidad y correlaciones]({{ "/codificacion/variabilidad-y-correlaciones/" | relative_url }})
+- [05 Codificación temporal]({{ "/codificacion/codificacion-temporal/" | relative_url }})
 
 Cada clase incluye lecturas gratuitas específicas y libros comerciales opcionales. No necesitas comprar libros para seguir el curso.
 
