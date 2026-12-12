@@ -24,6 +24,6 @@ Un curso abierto de neurociencia computacional y teórica con una meta concreta:
 
 **Primera clase:** 01 La neurona como sistema dinámico → 01 La membrana como circuito.
 
-**Estado:** curso en construcción. Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
+**Estado:** curso en construcción. Ya están disponibles el módulo 01 completo (seis clases) y las tres primeras clases del [módulo 02]({{ "/codificacion/" | relative_url }}). Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
 
 [Comenzar por la neurona]({{ "/neurona/" | relative_url }})
