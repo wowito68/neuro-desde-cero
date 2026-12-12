@@ -8,7 +8,9 @@ parent: "01 · La neurona como sistema dinámico"
 # 04 · Hodgkin–Huxley: canales iónicos y potencial de acción
 
 **Duración sugerida:** 110–130 minutos.
+
 **Requisitos previos:** clases 01 y 02; ecuaciones diferenciales con el método de Euler.
+
 **Herramientas:** papel y calculadora; Python recomendado.
 
 ## Qué aprenderás
@@ -22,6 +24,7 @@ parent: "01 · La neurona como sistema dinámico"
 ## 1. Lo que el LIF deja fuera
 
 En la clase 02 la espiga era una regla: cuando V cruza −50 mV anotamos una espiga y devolvemos V al reinicio. Funciona para contar espigas, pero no explica por qué la membrana se dispara ni de dónde sale la forma de la espiga, que sube a unos +40 mV y regresa en un par de milisegundos.
+
 En 1952, Alan Hodgkin y Andrew Huxley respondieron esa pregunta con experimentos en el axón gigante del calamar. Midieron por separado la corriente de sodio y la de potasio a distintos voltajes y escribieron ecuaciones que las reproducían. Su modelo predijo la forma y la velocidad del potencial de acción antes de que se conocieran las proteínas de los canales, y les valió el Nobel de 1963.
 
 ## 2. Corriente de un canal: conductancia por fuerza impulsora
@@ -33,6 +36,7 @@ I_{\text{ion}} = g_{\text{ion}}\,(V - E_{\text{ion}})
 $$
 
 g es la **conductancia** (cuántos canales están abiertos) y V − E es la **fuerza impulsora**. Con nuestra convención de signo, una corriente positiva sale de la célula y baja el voltaje. En reposo (V = −65 mV) el sodio tiene una fuerza impulsora de −115 mV: si se abren canales de sodio, entra corriente y la membrana sube. El potasio tiene +12 mV: si se abren canales de potasio, sale corriente y la membrana baja.
+
 La ecuación de la membrana es la de la clase 01 con tres corrientes en lugar de una:
 
 $$
@@ -77,6 +81,7 @@ Aquí el umbral no es un número escrito en el código. Es el voltaje a partir d
 ## 5. Unidades de este modelo
 
 Hodgkin y Huxley trabajaron por unidad de área de membrana, así que en esta clase usamos µF/cm² para C, mS/cm² para las conductancias y µA/cm² para las corrientes. Las cuentas siguen cerrando sin factores de conversión: mS/cm² · mV = µA/cm², y (µA/cm²) / (µF/cm²) = mV/ms.
+
 Ejemplo a mano: en reposo, g_K = 36 · 0.318⁴ ≈ 0.367 mS/cm². La corriente de potasio es 0.367 · (−65 − (−77)) ≈ 4.4 µA/cm², hacia afuera. La de sodio es ≈ −1.22 µA/cm² y la de fuga ≈ −3.18 µA/cm², ambas hacia adentro. Sumadas dan cero: por eso −65 mV es el reposo.
 
 ## 6. Ejemplo en Python sin dependencias

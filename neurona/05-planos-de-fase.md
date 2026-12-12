@@ -8,7 +8,9 @@ parent: "01 · La neurona como sistema dinámico"
 # 05 · Planos de fase: FitzHugh–Nagumo, puntos fijos y bifurcaciones
 
 **Duración sugerida:** 110–130 minutos.
+
 **Requisitos previos:** clase 04; derivadas parciales; matrices 2 × 2 (determinante).
+
 **Herramientas:** papel, lápiz para dibujar y calculadora; Python recomendado.
 
 ## Qué aprenderás
@@ -31,11 +33,13 @@ $$
 $$
 
 **v** hace el papel del voltaje y **w** el de la recuperación (sodio inactivado y potasio abierto). Usamos los valores clásicos a = 0.7, b = 0.8 y ε = 0.08. ε pequeño significa que w es lenta. Las unidades son adimensionales: el modelo conserva la forma de la dinámica, no los milivoltios.
+
 El término cúbico −v³/3 da la retroalimentación del sodio: para v intermedio, subir v hace que v suba más rápido. El término −w es el freno que llega después.
 
 ## 2. El plano de fase
 
 Con dos variables, el estado de la neurona en cada instante es un punto (v, w) en un plano. Las ecuaciones asignan a cada punto una flecha que dice hacia dónde se mueve. Una simulación es seguir las flechas.
+
 Las curvas más útiles son las **nulclinas**, donde una de las variables deja de cambiar:
 
 $$
@@ -50,6 +54,7 @@ Arriba de la nulclina de v, dv/dt < 0 y el estado se mueve hacia la izquierda; a
 ## 3. Punto fijo y estabilidad
 
 Donde las dos nulclinas se cruzan nada cambia: es un **punto fijo**, el reposo de la neurona. Con I = 0 está en v* ≈ −1.199, w* ≈ −0.624, sobre la rama izquierda de la N. Con b < 1 la recta y la N se cruzan una sola vez, para cualquier I.
+
 Para saber si el reposo es estable linealizamos alrededor del punto fijo. La **matriz jacobiana** reúne las derivadas parciales:
 
 $$
@@ -57,6 +62,7 @@ J = \begin{pmatrix} 1 - v^{*2} & -1 \\ \varepsilon & -\varepsilon\,b \end{pmatri
 $$
 
 En un sistema de dos variables, el punto fijo es estable si la **traza** (suma de la diagonal) es negativa y el **determinante** es positivo.
+
 Ejemplo a mano con I = 0: 1 − v*² = 1 − 1.438 = −0.438.
 
 $$
@@ -80,6 +86,7 @@ Ahora damos una patada al voltaje desde el reposo, como un pulso breve de corrie
 | 0.8 | 1.77 |
 
 Hasta 0.5 la respuesta es pequeña y proporcional. Entre 0.5 y 0.6 cambia por completo: v salta a la rama derecha de la N, recorre una espiga completa y vuelve. Una patada mayor produce casi la misma espiga. Es la respuesta **todo o nada** del potencial de acción.
+
 En el plano la explicación es geométrica. La rama del medio de la N separa dos destinos: si la patada deja el estado a su izquierda, vuelve directo al reposo; si lo deja a su derecha, la dinámica rápida lo lanza a la rama derecha antes de que w alcance a frenarlo. El umbral no es un número, es una región del plano.
 
 ## 5. Bifurcación de Hopf
@@ -96,6 +103,7 @@ Aumentemos la corriente constante I. La recta no se mueve, pero la N sube, y el 
 | 1.5 | −0.130 | 0.084 | 0 |
 
 La traza cruza cero cuando v*² = 1 − ε·b = 0.936, es decir, v* ≈ −0.967, lo que ocurre con I ≈ 0.331. Ahí el reposo pierde la estabilidad y aparece una oscilación sostenida: un **ciclo límite**. Este cambio cualitativo al mover un parámetro es una **bifurcación**, y esta en particular, en la que un par de valores propios complejos cruza al lado positivo, se llama **bifurcación de Hopf**. Con I mayor que ≈ 1.419 la traza vuelve a ser negativa: la neurona queda despolarizada pero en silencio, un estado que se llama bloqueo por despolarización.
+
 Fíjate en la frecuencia justo después de la bifurcación: con I = 0.34 el período es de unas 47 unidades de tiempo, no infinito. La oscilación nace con la frecuencia de la espiral que ya existía alrededor del punto fijo. Eso es la **excitabilidad de tipo II** que vimos en Hodgkin–Huxley: no hay frecuencias bajas. En las neuronas de **tipo I**, como el LIF, el disparo empieza por otro tipo de bifurcación (silla-nodo), en la que el reposo desaparece al chocar con otro punto fijo y la frecuencia puede empezar en cero.
 
 ## 6. Ejemplo en Python sin dependencias

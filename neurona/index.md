@@ -28,6 +28,7 @@ Objetivos → intuición biológica → modelo matemático → ejemplo a mano �
 ## Unidades
 
 Usamos milivoltios (mV), milisegundos (ms), megaohmios (MΩ), nanoamperios (nA) y nanofaradios (nF). Con ellas, MΩ · nA = mV y MΩ · nF = ms, así que las ecuaciones no necesitan factores de conversión.
+
 **Clases disponibles**
 
 - [01 La membrana como circuito]({{ "/neurona/membrana-como-circuito/" | relative_url }})

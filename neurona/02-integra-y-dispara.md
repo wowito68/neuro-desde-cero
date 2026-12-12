@@ -8,7 +8,9 @@ parent: "01 · La neurona como sistema dinámico"
 # 02 · Integra y dispara con fuga
 
 **Duración sugerida:** 90–110 minutos.
+
 **Requisitos previos:** clase 01; logaritmo natural.
+
 **Herramientas:** papel y calculadora; Python opcional.
 
 ## Qué aprenderás
@@ -22,6 +24,7 @@ parent: "01 · La neurona como sistema dinámico"
 ## 1. Intuición biológica: espigas todo o nada
 
 Si inyectas suficiente corriente en una neurona real, su voltaje no se queda en un equilibrio: cuando pasa de cierto valor, alrededor de −50 mV en muchas neuronas, se dispara un **potencial de acción**. El voltaje sube hasta unos +30 mV en menos de un milisegundo y regresa casi igual de rápido. A ese evento se le llama también **espiga** (*spike*).
+
 Las espigas de una misma neurona tienen casi siempre la misma forma. Lo que cambia con el estímulo es **cuántas** hay y **cuándo** ocurren. Esa observación justifica un atajo: no modelar la forma de la espiga, solo el momento en que sucede.
 
 ## 2. El modelo de integra y dispara con fuga
@@ -43,6 +46,7 @@ si V ≥ V_umbral:
 - **Dispara:** al cruzar el umbral se registra una espiga y el voltaje se reinicia.
 
 Usaremos los parámetros de la clase 01 (E_L = −70 mV, R = 10 MΩ, τ = 10 ms) con V_umbral = −50 mV y V_reinicio = −70 mV.
+
 Es un modelo **híbrido**: una ecuación diferencial continua más una regla discreta. La regla es una simplificación enorme, pero captura lo esencial del código neuronal y es tan barata de simular que permite redes de millones de neuronas.
 
 ## 3. La corriente mínima para disparar

@@ -8,7 +8,9 @@ parent: "01 · La neurona como sistema dinámico"
 # 06 · Sinapsis y pares de neuronas
 
 **Duración sugerida:** 100–120 minutos.
+
 **Requisitos previos:** clases 02 y 04 (corriente = conductancia × fuerza impulsora).
+
 **Herramientas:** papel y calculadora; Python recomendado.
 
 ## Qué aprenderás
@@ -22,6 +24,7 @@ parent: "01 · La neurona como sistema dinámico"
 ## 1. Qué pasa en una sinapsis
 
 Cuando una espiga llega al final del axón de la neurona **presináptica**, se liberan moléculas de neurotransmisor que cruzan un espacio de unos 20 nm y se unen a receptores de la neurona **postsináptica**. Muchos de esos receptores son canales iónicos: al unirse el transmisor, se abren durante unos milisegundos y luego se cierran.
+
 Para el modelo, lo que importa es eso: cada espiga presináptica abre una conductancia que después decae. El tipo de ion que deja pasar el canal decide su efecto:
 
 - **Excitadora** (glutamato, receptores AMPA): deja pasar sodio y potasio; su reversión es E_exc ≈ 0 mV, muy por encima del reposo, así que empuja el voltaje hacia arriba.
@@ -46,6 +49,7 @@ $$
 ## 3. Un potencial postsináptico
 
 Una sola espiga excitadora con Δg = 0.01 µS (10 nS), con la neurona en reposo, produce un **potencial postsináptico excitador** (PEPS) de **1.73 mV**, con su máximo unos 6.7 ms después de la espiga. Es un tamaño realista: en la corteza, un PEPS individual suele medir entre 0.5 y 2 mV. Para pasar de −70 a −50 mV hacen falta muchas entradas juntas.
+
 Ejemplo a mano: justo después de la espiga, la corriente es 0.01 µS · (0 − (−70)) mV = 0.7 nA. Si esa corriente se mantuviera, la membrana subiría hacia R · I = 7 mV, pero dura poco: la conductancia cae a la mitad en unos 3.5 ms y la membrana solo recorre una parte del camino.
 
 ## 4. Suma menos que lineal
@@ -88,6 +92,7 @@ V = \frac{E_L + R\,\langle g\rangle\,E_{\text{exc}}}{1 + R\,\langle g\rangle} = 
 $$
 
 justo por debajo del umbral. B dispara de todos modos porque g no es constante: sube en cada espiga de A y las fluctuaciones alrededor de la media cruzan el umbral. Con Δg = 0.1 µS la media ya queda en ≈ −48.1 mV y B dispara con regularidad.
+
 Ahora invertimos el papel de la sinapsis: B recibe 2.5 nA propios (62 Hz sin entrada) y A la **inhibe**.
 
 | Peso A → B inhibidor (µS) | Frecuencia de B (Hz) |

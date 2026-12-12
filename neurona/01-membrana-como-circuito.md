@@ -8,7 +8,9 @@ parent: "01 · La neurona como sistema dinámico"
 # 01 · La membrana como circuito
 
 **Duración sugerida:** 75–90 minutos.
+
 **Requisitos previos:** derivadas y la función exponencial; Python básico.
+
 **Herramientas:** papel y calculadora; Python opcional.
 
 ## Qué aprenderás
@@ -22,7 +24,9 @@ parent: "01 · La neurona como sistema dinámico"
 ## 1. Intuición biológica: una membrana que separa cargas
 
 Una neurona está envuelta por una membrana delgada que separa dos soluciones con iones disueltos: dentro abunda el potasio (K⁺) y fuera, el sodio (Na⁺) y el cloruro (Cl⁻). Unas proteínas, las bombas de sodio y potasio, mantienen esas diferencias de concentración gastando energía. Otras, los **canales iónicos**, dejan pasar ciertos iones.
+
 En reposo, la membrana deja pasar sobre todo potasio. El potasio tiende a salir a favor de su concentración, y cada ion que sale deja el interior un poco más negativo. El equilibrio entre esa tendencia y la atracción eléctrica produce un **potencial de reposo** de alrededor de −70 mV: el interior es más negativo que el exterior. El valor exacto depende del tipo de neurona y suele estar entre −60 y −80 mV.
+
 Todo el módulo trata de cómo cambia ese voltaje cuando llega corriente a la neurona.
 
 ## 2. El modelo: un capacitor y una resistencia en paralelo
@@ -82,6 +86,7 @@ Usaremos estos valores típicos durante todo el módulo:
 </table>
 
 Con I = 1.5 nA, R·I = 15 mV y el voltaje se estabiliza en V∞ = −70 + 15 = −55 mV.
+
 ¿Qué tan rápido llega? Si parte del reposo cuando se enciende la corriente, la solución exacta de la ecuación es:
 
 $$

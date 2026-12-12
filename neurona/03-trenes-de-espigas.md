@@ -8,7 +8,9 @@ parent: "01 · La neurona como sistema dinámico"
 # 03 · Trenes de espigas y tasa de disparo
 
 **Duración sugerida:** 90–110 minutos.
+
 **Requisitos previos:** clase 02; media, varianza y desviación estándar.
+
 **Herramientas:** papel y calculadora; Python opcional.
 
 ## Qué aprenderás
@@ -59,6 +61,7 @@ El CV no tiene unidades. Un tren perfectamente regular, como el del modelo LIF c
 ## 4. El proceso de Poisson
 
 Las neuronas de la corteza, registradas en animales despiertos, suelen disparar de forma mucho más irregular que un LIF con corriente constante. Un modelo de referencia para esa irregularidad es el **proceso de Poisson**: en cada intervalo diminuto Δt la neurona dispara con probabilidad r · Δt, independientemente de lo que haya pasado antes. r es la tasa.
+
 De esa definición se deducen tres propiedades:
 
 - Los ISI siguen una **distribución exponencial** con media 1 / r. Los intervalos cortos son los más probables, pero hay intervalos largos de vez en cuando.
