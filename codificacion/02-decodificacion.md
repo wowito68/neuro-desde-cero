@@ -8,7 +8,9 @@ parent: "02 · Codificación neuronal"
 # 02 · Decodificación de poblaciones
 
 **Duración sugerida:** 100–120 minutos.
+
 **Requisitos previos:** clase 01 de este módulo; senos, cosenos y logaritmos.
+
 **Herramientas:** papel y calculadora; Python recomendado.
 
 ## Qué aprenderás
@@ -21,6 +23,7 @@ parent: "02 · Codificación neuronal"
 ## 1. El problema inverso
 
 La clase anterior iba del estímulo a la respuesta: dada una orientación, ¿cuántas espigas esperamos? El cerebro tiene el problema contrario. Una neurona de la corteza motora o de un área visual superior solo ve las espigas de otras neuronas y tiene que actuar como si supiera el estímulo. A eso se le llama **decodificar**.
+
 Con una sola neurona ruidosa es imposible: un conteo de 10 espigas puede venir de dos orientaciones distintas, una a cada lado del pico, y de muchas otras por puro ruido. Con una **población** de neuronas que prefieren estímulos distintos, la ambigüedad desaparece.
 
 ## 2. Una población de direcciones
@@ -32,6 +35,7 @@ r_i(s) = r_0 + (r_{\max} - r_0)\,\max\bigl(0,\ \cos(s - p_i)\bigr)
 $$
 
 con ocho neuronas de direcciones preferidas p_i = 0°, 45°, …, 315°, r_0 = 5 Hz y r_max = 35 Hz. Contamos espigas durante T = 0.2 s.
+
 Para s = 60°, los conteos esperados son 4.0, 6.8, 6.2, 2.55, 1, 1, 1 y 1. En un ensayo simulado la población dio:
 
 ```text

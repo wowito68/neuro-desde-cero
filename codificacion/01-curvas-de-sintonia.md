@@ -8,7 +8,9 @@ parent: "02 · Codificación neuronal"
 # 01 · Curvas de sintonía
 
 **Duración sugerida:** 90–110 minutos.
+
 **Requisitos previos:** clase 03 del módulo 01 (tasa de disparo y procesos de Poisson).
+
 **Herramientas:** papel y calculadora; Python recomendado.
 
 ## Qué aprenderás
@@ -21,6 +23,7 @@ parent: "02 · Codificación neuronal"
 ## 1. De la neurona al estímulo
 
 En 1959, David Hubel y Torsten Wiesel registraron neuronas de la corteza visual primaria de un gato mientras le mostraban barras de luz. Cada neurona respondía con fuerza a una orientación concreta, por ejemplo barras verticales, cada vez menos a orientaciones cercanas y casi nada a las perpendiculares.
+
 Esa relación entre el estímulo s y la tasa media r(s) es la **curva de sintonía** de la neurona. Hay curvas de sintonía para la orientación de una barra, la dirección de un movimiento, la frecuencia de un sonido, la posición del animal en una habitación o la posición del brazo antes de moverlo. Es la forma más común de resumir qué "codifica" una neurona.
 
 ## 2. Un modelo de curva
@@ -47,6 +50,7 @@ En una orientación real, 0° y 180° son la misma barra; con σ = 20° la campa
 ## 3. La respuesta no se repite
 
 Si mostramos la misma barra muchas veces, la neurona no da siempre el mismo número de espigas. Un buen primer modelo, el de la clase 03 del módulo 01, es que el conteo n en una ventana de T segundos sigue una distribución de Poisson con media r(s) · T. Su varianza es igual a su media.
+
 Por eso, un experimento real estima la curva promediando muchos ensayos. Con 30 ensayos de 0.5 s:
 
 | Orientación (°) | Tasa estimada (Hz) | Tasa real (Hz) |
@@ -66,6 +70,7 @@ d' = \frac{\lvert \mu_2 - \mu_1 \rvert}{\sqrt{(\sigma_1^2 + \sigma_2^2)/2}}
 $$
 
 la distancia entre las medias en unidades de desviación típica. Con Poisson, σ² = μ. Valores de d′ cercanos a 1 indican una discriminación modesta (alrededor de 70 % de aciertos); cerca de 0, ninguna.
+
 Ejemplo a mano con T = 0.5 s: r(70) ≈ 25.05 Hz da μ₁ ≈ 12.5 espigas; r(80) ≈ 35.5 Hz da μ₂ ≈ 17.8. La diferencia es 5.2 y la raíz de la varianza media es √15.1 ≈ 3.9, así que d′ ≈ 1.35.
 
 | Par de orientaciones | d′ (T = 0.5 s) |

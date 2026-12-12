@@ -27,6 +27,7 @@ Objetivos → intuición biológica → modelo matemático → ejemplo a mano �
 ## Notación
 
 Usamos s para el estímulo, r(s) para la tasa media en espigas por segundo (Hz), T para la ventana de conteo en segundos y n para el número de espigas contadas. Con un proceso de Poisson, el conteo tiene media r(s) · T y varianza igual a la media.
+
 **Clases disponibles**
 
 - [01 Curvas de sintonía]({{ "/codificacion/curvas-de-sintonia/" | relative_url }})

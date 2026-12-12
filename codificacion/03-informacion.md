@@ -8,7 +8,9 @@ parent: "02 · Codificación neuronal"
 # 03 · Información en las espigas
 
 **Duración sugerida:** 100–120 minutos.
+
 **Requisitos previos:** clases 01 y 02 de este módulo; logaritmos y probabilidad condicional.
+
 **Herramientas:** papel y calculadora; Python recomendado.
 
 ## Qué aprenderás
@@ -39,6 +41,7 @@ La entropía es máxima cuando todas las opciones son igual de probables y es ce
 ## 3. Variabilidad útil y ruido
 
 Ahora la variable es el conteo de espigas N de una neurona. Supongamos que hay dos estímulos igual de probables: ante A la neurona dispara a 5 Hz y ante B a 20 Hz, con conteos de Poisson en una ventana T.
+
 La entropía total H(N) mide cuánto varía el conteo de un ensayo a otro, mezclando los dos estímulos. Pero parte de esa variabilidad ocurriría aunque el estímulo fuera siempre el mismo: es el ruido de Poisson. Esa parte es la **entropía condicional** H(N | S), el promedio de la entropía de N para cada estímulo. Lo que queda es la variabilidad que se debe al estímulo, la **información mutua**:
 
 $$
@@ -68,6 +71,7 @@ Un ensayo sin espigas inclina mucho la balanza hacia A, pero no la decide. Con c
 | 1.0 | 4.643 | 3.691 | 0.951 |
 
 Todo en bits. Las dos entropías crecen con T, porque hay más conteos posibles, pero su diferencia crece más despacio y se acerca a 1 bit sin pasarlo. Con 1 s, la neurona casi resuelve la pregunta de A o B.
+
 La misma tendencia aparece en el error de la mejor regla posible, que en este caso es un umbral sobre el conteo:
 
 | T (s) | Error mínimo |
