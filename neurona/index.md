@@ -14,7 +14,7 @@ Al terminar podrás escribir y simular la ecuación de una membrana pasiva, cons
 3. Trenes de espigas: tasa de disparo, intervalos entre espigas y procesos de Poisson.
 4. Hodgkin–Huxley: canales de sodio y potasio y el potencial de acción.
 5. Planos de fase: FitzHugh–Nagumo, puntos fijos y bifurcaciones.
-6. Sinapsis y pares de neuronas: corrientes sinápticas y sincronía.
+6. Sinapsis y pares de neuronas: conductancias sinápticas, excitación e inhibición.
 ## Convención de cada clase
 Objetivos → intuición biológica → modelo matemático → ejemplo a mano → simulación en código → ejercicios → respuestas → conexión con la investigación.
 ## Unidades
@@ -23,7 +23,12 @@ Usamos milivoltios (mV), milisegundos (ms), megaohmios (MΩ), nanoamperios (nA) 
 - [01 La membrana como circuito]({{ "/neurona/membrana-como-circuito/" | relative_url }})
 - [02 Integra y dispara con fuga]({{ "/neurona/integra-y-dispara/" | relative_url }})
 - [03 Trenes de espigas y tasa de disparo]({{ "/neurona/trenes-de-espigas/" | relative_url }})
+- [04 Hodgkin–Huxley y el potencial de acción]({{ "/neurona/hodgkin-huxley/" | relative_url }})
+- [05 Planos de fase y bifurcaciones]({{ "/neurona/planos-de-fase/" | relative_url }})
+- [06 Sinapsis y pares de neuronas]({{ "/neurona/sinapsis-y-pares/" | relative_url }})
 
 Cada clase incluye lecturas gratuitas específicas y libros comerciales opcionales. No necesitas comprar libros para seguir el curso.
 
 [Ir a la primera clase]({{ "/neurona/membrana-como-circuito/" | relative_url }})
+
+Al terminar el módulo, sigue con [02 · Codificación neuronal]({{ "/codificacion/" | relative_url }}).
