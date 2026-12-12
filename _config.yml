@@ -8,6 +8,8 @@ search_enabled: true
 color_scheme: light
 aux_links:
   Portafolio de Guillermo: https://wowito68.github.io/
+  Topología Computacional desde Cero: https://wowito68.github.io/topologia-desde-cero/
+  Sistemas Dinámicos Computacionales desde Cero: https://wowito68.github.io/dinamicos-desde-cero/
   Visión desde Cero: https://wowito68.github.io/vision-desde-cero/
   Repositorio: https://github.com/wowito68/neuro-desde-cero
 exclude:
