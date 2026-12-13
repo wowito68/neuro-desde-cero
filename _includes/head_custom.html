@@ -115,3 +115,61 @@
     else colocarBoton();
   })();
 </script>
+
+<!-- Pantalla ancha e índice de la clase -->
+<style>
+  @media (min-width: 66.5rem) {
+    .side-bar { width: 17.5rem; min-width: 17.5rem; }
+    .side-bar .site-header, .side-bar .site-nav, .side-bar .site-footer, .side-bar .nav-list { width: 100%; }
+    .side-bar + .main { margin-left: 17.5rem; max-width: none; }
+    .main-header { padding-right: 1rem; }
+    .main-content-wrap { padding: 2rem 3rem; }
+    .main-content-wrap > * { max-width: 56rem; margin-left: auto; margin-right: auto; }
+  }
+  .indice-clase { display: none; }
+  @media (min-width: 75rem) {
+    .main-content-wrap.con-indice { display: grid; grid-template-columns: minmax(0, 56rem) 14rem; grid-template-rows: auto auto 1fr; column-gap: 3rem; justify-content: center; }
+    .main-content-wrap.con-indice > * { grid-column: 1; width: 100%; min-width: 0; margin-left: 0; margin-right: 0; }
+    .main-content-wrap.con-indice > .indice-clase { display: block; grid-column: 2; grid-row: 1 / span 3; align-self: start; position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow-y: auto; font-size: .8125rem; line-height: 1.4; }
+  }
+  .indice-clase p { margin: 0 0 .6rem; font-size: .7rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; opacity: .7; }
+  .indice-clase a { display: block; padding: .35rem 0 .35rem .8rem; border-left: 2px solid rgba(124, 92, 214, .25); background: none; color: inherit !important; opacity: .75; text-decoration: none; }
+  .indice-clase a:hover { opacity: 1; }
+  .indice-clase a.activo { border-left-color: #a78bfa; opacity: 1; font-weight: 600; }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var caja = document.querySelector(".main-content-wrap");
+    var titulos = Array.prototype.slice.call(document.querySelectorAll(".main-content h2[id]"));
+    if (!caja || titulos.length < 2) return;
+
+    var indice = document.createElement("nav");
+    indice.className = "indice-clase";
+    indice.setAttribute("aria-label", "En esta clase");
+    indice.innerHTML = "<p>En esta clase</p>";
+    var enlaces = titulos.map(function (titulo) {
+      var copia = titulo.cloneNode(true);
+      copia.querySelectorAll(".anchor-heading").forEach(function (n) { n.remove(); });
+      copia.querySelectorAll("a").forEach(function (n) { n.replaceWith.apply(n, n.childNodes); });
+      var enlace = document.createElement("a");
+      enlace.href = "#" + titulo.id;
+      while (copia.firstChild) enlace.appendChild(copia.firstChild);
+      indice.appendChild(enlace);
+      return enlace;
+    });
+    caja.appendChild(indice);
+    caja.classList.add("con-indice");
+
+    var actual = -1;
+    function marcar() {
+      var i = 0;
+      titulos.forEach(function (t, k) { if (t.getBoundingClientRect().top < 140) i = k; });
+      if (i === actual) return;
+      actual = i;
+      enlaces.forEach(function (a, k) { a.classList.toggle("activo", k === i); });
+      indice.scrollTop = enlaces[i].offsetTop - indice.clientHeight / 2;
+    }
+    window.addEventListener("scroll", marcar, { passive: true });
+    marcar();
+  });
+</script>
