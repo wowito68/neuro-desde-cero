@@ -26,6 +26,9 @@ nav_external_links:
   - title: "Curso de filosofía de la mente"
     url: https://wowito68.github.io/mente-desde-cero/
     opens_in_new_tab: false
+  - title: "Curso de filosofía de las matemáticas"
+    url: https://wowito68.github.io/filosofia-matematicas-desde-cero/
+    opens_in_new_tab: false
 exclude:
   - README.md
   - Gemfile
